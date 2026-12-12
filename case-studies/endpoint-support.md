@@ -5,9 +5,9 @@ Handled slow computers, storage cleanup, application issues and peripheral setup
 
 ## Representative workflow
 1. Establish scope
-2. inspect resources and settings
-3. apply approved remediation
-4. validate with user.
+2. Inspect resources and settings
+3. Apply approved remediation
+4. Validate with user.
 
 ## Skills
 Windows, ConnectWise RMM, printers, scanners.

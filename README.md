@@ -8,6 +8,8 @@ I support business users in a managed service provider environment, with practic
 
 [New Office IT Infrastructure & Workstation Deployment](case-studies/new-office-deployment.md) — onsite computer, monitor and peripheral setup, cable management, Office activation, Outlook configuration and MFA setup.
 
+[Theater IT Infrastructure and POS Connectivity](case-studies/theater-infrastructure.md) — network port identification, POS connectivity, check printers, Ethernet printer setup and assistance with two wireless access point installations.
+
 ## Professional experience case studies
 
 | Case study | Technologies |

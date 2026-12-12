@@ -1,16 +1,17 @@
 # Enterprise IT Operations
 
-Professional IT support and infrastructure portfolio by Zachary Lopez.
+**Zachary Lopez | IT Support & Infrastructure Portfolio**
 
-I support business users in a managed service provider environment, with practical experience in Microsoft 365 administration, endpoint support, networking and remote access.
+Representative professional experience from managed IT services supporting 1,200+ endpoints across 20+ organizations, with approximately 10–20 daily support tickets.
 
-## Featured deployment project
+## Featured infrastructure projects
 
-[New Office IT Infrastructure & Workstation Deployment](case-studies/new-office-deployment.md) — onsite computer, monitor and peripheral setup, cable management, Office activation, Outlook configuration and MFA setup.
+| Project | Scope |
+| --- | --- |
+| [New Office Deployment](case-studies/new-office-deployment.md) | Onsite workstation setup, peripherals, cable management, Office activation, Outlook and MFA |
+| [Theater Infrastructure & POS Connectivity](case-studies/theater-infrastructure.md) | Ethernet port testing, POS connectivity, concession receipt printers and assistance with network printer and wireless AP installations |
 
-[Theater IT Infrastructure and POS Connectivity](case-studies/theater-infrastructure.md) — network port identification, POS connectivity, receipt printers for concession stands, Ethernet printer setup and assistance with two wireless access point installations.
-
-## Professional experience case studies
+## Support and administration case studies
 
 | Case study | Technologies |
 | --- | --- |
@@ -21,10 +22,18 @@ I support business users in a managed service provider environment, with practic
 | [Cloud File Synchronization](case-studies/cloud-file-sync.md) | OneDrive, SharePoint, Dropbox |
 | [Business Telephony](case-studies/telephony-support.md) | RingCentral |
 
-## Independent lab
+## Additional operational responsibilities
 
-[Active Directory Enterprise Lab](https://github.com/ZacharyLopez/Active-Directory-Enterprise-Lab)
+- Backup Radar management and backup status auditing.
+- Windows Server maintenance and updates.
+- Endpoint and security alert monitoring.
+
+## Independent technical lab
+
+[Active Directory Enterprise Lab](https://github.com/ZacharyLopez/Active-Directory-Enterprise-Lab) — Windows Server, domain services, network configuration and PowerShell provisioning.
 
 ## Scope and confidentiality
 
-These generalized descriptions reflect professional responsibilities and illustrative troubleshooting workflows, not verified individual incident reports. No client identities, internal configurations, credentials or proprietary materials are included. Review employer confidentiality and intellectual property policies before public distribution.
+These generalized descriptions reflect professional responsibilities and illustrative troubleshooting workflows, not verified individual incident reports. They are intended to exclude client identities, internal configurations, credentials and proprietary materials. Employer confidentiality and intellectual property policies apply.
+
+[Professional profile](https://github.com/ZacharyLopez) · [LinkedIn](https://linkedin.com/in/0x1zlopez)

@@ -4,6 +4,10 @@ Professional IT support and infrastructure portfolio by Zachary Lopez.
 
 I support business users in a managed service provider environment, with practical experience in Microsoft 365 administration, endpoint support, networking and remote access.
 
+## Featured deployment project
+
+[New Office IT Infrastructure & Workstation Deployment](case-studies/new-office-deployment.md) — onsite computer, monitor and peripheral setup, cable management, Office activation, Outlook configuration and MFA setup.
+
 ## Professional experience case studies
 
 | Case study | Technologies |

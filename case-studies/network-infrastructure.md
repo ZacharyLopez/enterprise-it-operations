@@ -5,9 +5,9 @@ Assisted with onsite tracing and mapping of physical Ethernet connections.
 
 ## Representative workflow
 1. Identify endpoints
-2. trace connections
-3. document verified links
-4. flag unknown connections.
+2. Trace connections
+3. Document verified links
+4. Flag unknown connections.
 
 ## Skills
 LAN infrastructure, Ethernet, documentation.

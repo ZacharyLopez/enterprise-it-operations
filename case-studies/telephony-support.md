@@ -5,9 +5,9 @@ Assisted with phone support and call queue changes.
 
 ## Representative workflow
 1. Confirm routing requirements
-2. review configuration
-3. apply approved changes
-4. test routing.
+2. Review configuration
+3. Apply approved changes
+4. Test routing.
 
 ## Skills
 RingCentral.

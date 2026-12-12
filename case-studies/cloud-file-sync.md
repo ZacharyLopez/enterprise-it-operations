@@ -5,10 +5,10 @@ Supported cloud file synchronization and access issues.
 
 ## Representative workflow
 1. Check connectivity and account
-2. inspect sync errors
-3. verify permissions and storage
-4. protect unsynced files
-5. validate sync.
+2. Inspect sync errors
+3. Verify permissions and storage
+4. Protect unsynced files
+5. Validate sync.
 
 ## Skills
 OneDrive, SharePoint, Dropbox.

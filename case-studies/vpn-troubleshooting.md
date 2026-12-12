@@ -5,10 +5,10 @@ Supported users with VPN login and remote access issues.
 
 ## Representative workflow
 1. Check connectivity
-2. identify errors
-3. validate authorized access
-4. inspect client settings
-5. test approved resources.
+2. Identify errors
+3. Validate authorized access
+4. Inspect client settings
+5. Test approved resources.
 
 ## Skills
 SonicWall NetExtender, Windows, RDP.

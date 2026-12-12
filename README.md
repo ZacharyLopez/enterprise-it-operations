@@ -1,39 +1,40 @@
 # Enterprise IT Operations
 
-**Zachary Lopez | IT Support & Infrastructure Portfolio**
+**Zachary Lopez | IT Support Technician | Infrastructure Portfolio**
 
-Representative professional experience from managed IT services supporting 1,200+ endpoints across 20+ organizations, with approximately 10–20 daily support tickets.
+A concise portfolio of managed services work and representative support workflows. Experience includes supporting an MSP environment serving **1,200+ endpoints across 20+ organizations**, with approximately **10–20 tickets per day**.
 
-## Featured infrastructure projects
+## Start here
 
-| Project | Scope |
+| Case study | What it shows |
 | --- | --- |
-| [New Office Deployment](case-studies/new-office-deployment.md) | Onsite workstation setup, peripherals, cable management, Office activation, Outlook and MFA |
-| [Theater Infrastructure & POS Connectivity](case-studies/theater-infrastructure.md) | Ethernet port testing, POS connectivity, concession receipt printers and assistance with network printer and wireless AP installations |
+| [New office workstation deployment](case-studies/new-office-deployment.md) | Onsite workstation and peripheral setup, cable management, Office, Outlook and MFA |
+| [Theater infrastructure and POS connectivity](case-studies/theater-infrastructure.md) | Ethernet port identification, POS connectivity, receipt printers and assistance with wireless access point installations |
+| [Microsoft 365 user lifecycle](case-studies/microsoft-365-user-lifecycle.md) | User provisioning, licensing, access restrictions, password resets and shared mailboxes |
 
-## Support and administration case studies
+## Support workflows
 
-| Case study | Technologies |
-| --- | --- |
-| [Microsoft 365 User Lifecycle](case-studies/microsoft-365-user-lifecycle.md) | Microsoft 365, Exchange Online, MFA |
-| [Network Infrastructure Mapping](case-studies/network-infrastructure.md) | Ethernet, LAN |
-| [VPN and Remote Access](case-studies/vpn-troubleshooting.md) | SonicWall, RDP |
-| [Windows Endpoint Support](case-studies/endpoint-support.md) | Windows, RMM |
-| [Cloud File Synchronization](case-studies/cloud-file-sync.md) | OneDrive, SharePoint, Dropbox |
-| [Business Telephony](case-studies/telephony-support.md) | RingCentral |
+| Area | Case study | Tools and concepts |
+| --- | --- | --- |
+| Network documentation | [Physical network mapping](case-studies/network-infrastructure.md) | Ethernet, LAN |
+| Remote access | [VPN and RDP support](case-studies/vpn-troubleshooting.md) | SonicWall NetExtender, Windows, RDP |
+| Endpoint support | [Windows endpoint troubleshooting](case-studies/endpoint-support.md) | Windows, ConnectWise RMM, printers and scanners |
+| File access and sync | [Cloud file synchronization](case-studies/cloud-file-sync.md) | OneDrive, SharePoint, Dropbox |
+| Business telephony | [Phone and call queue support](case-studies/telephony-support.md) | RingCentral |
 
-## Additional operational responsibilities
+## Additional responsibilities
 
-- Backup Radar management and backup status auditing.
 - Windows Server maintenance and updates.
+- Backup Radar administration and backup status review.
 - Endpoint and security alert monitoring.
+- User support across Microsoft 365 and common business applications.
 
-## Independent technical lab
+## Related project
 
-[Active Directory Enterprise Lab](https://github.com/ZacharyLopez/Active-Directory-Enterprise-Lab) — Windows Server, domain services, network configuration and PowerShell provisioning.
+[Active Directory Enterprise Lab](https://github.com/ZacharyLopez/Active-Directory-Enterprise-Lab) — an independent Windows Server lab covering AD DS, DNS, DHCP, RRAS/NAT and PowerShell provisioning.
 
-## Scope and confidentiality
+## Privacy and scope
 
-These generalized descriptions reflect professional responsibilities and illustrative troubleshooting workflows, not verified individual incident reports. They are intended to exclude client identities, internal configurations, credentials and proprietary materials. Employer confidentiality and intellectual property policies apply.
+Client and organization names, internal configurations, credentials, device counts and other identifying details are excluded. Case studies describe reported professional responsibilities or representative workflows; they do not claim to document specific client incidents or unverified outcomes. Access and changes are performed only as authorized.
 
-[Professional profile](https://github.com/ZacharyLopez) · [LinkedIn](https://linkedin.com/in/0x1zlopez)
+[GitHub profile](https://github.com/ZacharyLopez) · [LinkedIn](https://linkedin.com/in/0x1zlopez)

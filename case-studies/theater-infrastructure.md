@@ -5,7 +5,7 @@ Supported onsite technical work at a movie theater.
 
 ## Contributions
 - Assisted with probing and identifying network ports for POS internet connectivity.
-- Set up check printers.
+- Set up receipt printers for concession stands.
 - Assisted another technician with printer installation and Ethernet connectivity.
 - Assisted with two wireless access point installations; did not independently install the access points.
 
